@@ -104,7 +104,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p3"><br></p>
       </td>
       <td valign="top" class="td2">
-        <h2><p class="head">Class Instruction</p></h2>
+        <p class="head">Class Instruction</p>
         <p class="p6">This class reprents a disassembled instruction. The class defines some constants, like <b>ARCHITECTURE_UNKNOWN</b>, <b>ARCHITECTURE_i386</b> and <b>ARCHITECTURE_X86_64</b></p>
         <p class="p7"><b>stringForArchitecture(t)</b></p>
         <p class="p8"><i>[static]</i></p>
