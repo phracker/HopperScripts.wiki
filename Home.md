@@ -1,1 +1,1 @@
-* [Hopper Script Reference](https://github.com/phracker/HopperScripts/wiki/Hopper-Scripting-Reference)
+* [Hopper Script Reference](https://github.com/phracker/HopperScripts/wiki/Hopper-Script-Reference)
