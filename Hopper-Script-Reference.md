@@ -19,6 +19,7 @@
     span.s2 {color: #000000}
     span.s3 {text-decoration: underline}
     span.s4 {text-decoration: underline ; color: #0000ee}
+    p.header {font-weight: bold}
     table.t1 {border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #808080 #808080 #808080 #808080}
     td.td1 {width: 233.0px; margin: 0.5px 0.5px 0.5px 0.5px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #808080 #808080 #808080 #808080; padding: 1.0px 1.0px 1.0px 1.0px}
     td.td2 {width: 429.0px; margin: 0.5px 0.5px 0.5px 0.5px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #808080 #808080 #808080 #808080; padding: 1.0px 1.0px 1.0px 1.0px}
@@ -35,7 +36,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
   <tbody>
     <tr>
       <td valign="top" class="td1">
-        <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">Class Instruction</span></p>
+        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">Class Instruction</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getArchitecture</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getArgumentCount</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getFormattedArgument</span></p>
@@ -78,7 +79,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">stringForType</span></p>
         <p class="p4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="s4">writeByte</span></p>
         <p class="p3"><br></p>
-        <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">Class Document</span></p>
+        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">Class Document</span></p>
         <p class="p4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="s4">ask</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getCurrentAddress</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getCurrentColumn</span></p>
@@ -103,7 +104,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p3"><br></p>
       </td>
       <td valign="top" class="td2">
-        <p class="p5">Class Instruction</p>
+        <p class="head">Class Instruction</p>
         <p class="p6">This class reprents a disassembled instruction. The class defines some constants, like <b>ARCHITECTURE_UNKNOWN</b>, <b>ARCHITECTURE_i386</b> and <b>ARCHITECTURE_X86_64</b></p>
         <p class="p7"><b>stringForArchitecture(t)</b></p>
         <p class="p8"><i>[static]</i></p>
