@@ -19,7 +19,7 @@
     span.s2 {color: #000000}
     span.s3 {text-decoration: underline}
     span.s4 {text-decoration: underline ; color: #0000ee}
-    p.header {font-weight: bold}
+    p.head {font-weight: bold}
     table.t1 {border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #808080 #808080 #808080 #808080}
     td.td1 {width: 233.0px; margin: 0.5px 0.5px 0.5px 0.5px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #808080 #808080 #808080 #808080; padding: 1.0px 1.0px 1.0px 1.0px}
     td.td2 {width: 429.0px; margin: 0.5px 0.5px 0.5px 0.5px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #808080 #808080 #808080 #808080; padding: 1.0px 1.0px 1.0px 1.0px}
