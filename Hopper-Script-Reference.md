@@ -36,7 +36,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
   <tbody>
     <tr>
       <td valign="top" class="td1">
-        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Instruction</h2></span></p><hr>
+        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Instruction</h2></span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getArchitecture</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getArgumentCount</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getFormattedArgument</span></p>
@@ -47,7 +47,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">isAnInconditionalJump</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">stringForArchitecture</span></p>
         <p class="p3"><br></p>
-        <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Segment</h2></span></p><hr>
+        <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Segment</h2></span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">disassembleWholeSegment</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getCommentAtAddress</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getFileOffset</span></p>
@@ -79,7 +79,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">stringForType</span></p>
         <p class="p4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="s4">writeByte</span></p>
         <p class="p3"><br></p>
-        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Document</h2></span></p><hr>
+        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Document</h2></span></p>
         <p class="p4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="s4">ask</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getCurrentAddress</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getCurrentColumn</span></p>
@@ -104,7 +104,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p3"><br></p>
       </td>
       <td valign="top" class="td2">
-        <p class="head">Class Instruction</p>
+        <h2><p class="head">Class Instruction</p></h2>
         <p class="p6">This class reprents a disassembled instruction. The class defines some constants, like <b>ARCHITECTURE_UNKNOWN</b>, <b>ARCHITECTURE_i386</b> and <b>ARCHITECTURE_X86_64</b></p>
         <p class="p7"><b>stringForArchitecture(t)</b></p>
         <p class="p8"><i>[static]</i></p>
@@ -125,7 +125,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p9">Returns True if the instruction represents a conditional jump.</p>
         <p class="p7"><b>getInstructionLength()</b></p>
         <p class="p9">Returns the instruction length in byte.</p>
-        <p class="p5">Class Segment</p>
+        <h2><p class="p5">Class Segment</p></h2>
         <p class="p6">This class represents a segment of a disassembled file. The class defines some values that are used as the type of bytes of the disassembled file.</p>
         <p class="p6">&nbsp;&nbsp;&nbsp;&nbsp;<b>TYPE_UNDEFINED</b> : an undefined byte</p>
         <p class="p6">&nbsp;&nbsp;&nbsp;&nbsp;<b>TYPE_NEXT</b> : a byte that is part of a larger data type (ex, the second byte of a 4 bytes integer...)</p>
@@ -199,7 +199,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p9">Get the disassembled instruction at a given address.</p>
         <p class="p7"><b>getReferencesOfAddress(addr)</b></p>
         <p class="p9">Get the list of address that reference a given address.</p>
-        <p class="p5">Class Document</p>
+       <h2><p class="p5">Class Document</p></h2>
         <p class="p6">This class represents the disassembled document. A document is a set of segments.</p>
         <p class="p7"><b>getCurrentDocument()</b></p>
         <p class="p8"><i>[static]</i></p>
