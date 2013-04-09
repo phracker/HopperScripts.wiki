@@ -36,7 +36,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
   <tbody>
     <tr>
       <td valign="top" class="td1">
-        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">Class Instruction</span></p>
+        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Instruction</h2></span></p><hr>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getArchitecture</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getArgumentCount</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getFormattedArgument</span></p>
@@ -47,7 +47,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">isAnInconditionalJump</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">stringForArchitecture</span></p>
         <p class="p3"><br></p>
-        <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">Class Segment</span></p>
+        <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Segment</h2></span></p><hr>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">disassembleWholeSegment</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getCommentAtAddress</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getFileOffset</span></p>
@@ -79,7 +79,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">stringForType</span></p>
         <p class="p4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="s4">writeByte</span></p>
         <p class="p3"><br></p>
-        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">Class Document</span></p>
+        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Document</h2></span></p><hr>
         <p class="p4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="s4">ask</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getCurrentAddress</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getCurrentColumn</span></p>
