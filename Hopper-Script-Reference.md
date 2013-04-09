@@ -36,7 +36,7 @@ I tried to named the functions in a way that makes it easy to find them. Fell fr
   <tbody>
     <tr>
       <td valign="top" class="td1">
-        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3"><h2>Class Instruction</h2></span></p>
+        <p class="head"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">Class Instruction</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getArchitecture</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getArgumentCount</span></p>
         <p class="p2"><span class="s2">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="s3">getFormattedArgument</span></p>
