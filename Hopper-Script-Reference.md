@@ -1,37 +1,9 @@
-<html><head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="1138.51">
-  <style type="text/css">
-    p.p1 {margin: 0.0px 0.0px 14.0px 0.0px; font: 15.0px 'Lucida Grande'}
-    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Lucida Grande'; color: #0000ee}
-    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Lucida Grande'; min-height: 16.0px}
-    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Lucida Grande'}
-    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 19.0px 'Lucida Grande'; background-color: #ddddee}
-    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; font: 15.0px 'Lucida Grande'}
-    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; font: 17.0px 'Lucida Grande'; background-color: #ddddee}
-    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 15.0px 'Courier New'; background-color: #ddddee}
-    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px 'Lucida Grande'}
-    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 15.0px 'Lucida Grande'; min-height: 18.0px}
-    span.s1 {color: #0000ee}
-    span.s2 {color: #000000}
-    span.s3 {text-decoration: underline}
-    span.s4 {text-decoration: underline ; color: #0000ee}
-    p.head {font-weight: bold}
-    table.t1 {border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #808080 #808080 #808080 #808080}
-    td.td1 {width: 233.0px; margin: 0.5px 0.5px 0.5px 0.5px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #808080 #808080 #808080 #808080; padding: 1.0px 1.0px 1.0px 1.0px}
-    td.td2 {width: 429.0px; margin: 0.5px 0.5px 0.5px 0.5px; border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color: #808080 #808080 #808080 #808080; padding: 1.0px 1.0px 1.0px 1.0px}
-  </style>
-</head>
-<body>
-<p class="p1">You will find here all the public classes and methods that you can use to script Hopper with the Python language. <br>
+You will find here all the public classes and methods that you can use to script Hopper with the Python language.
 Before using the scripting capabilities of Hopper, you have to understand how Hopper considers its documents. The main idea is that a document is a set of segments, each of them containing typed bytes. Indeed, let's consider a standard MachO file. It will contains at least one segment of code (usually named TEXT) containing many bytes. Hopper attach some information to each bytes of each segments. At the loading time, all bytes are set to the type <b>TYPE_UNDEFINED</b>. Then, starting from the entry point, Hopper will starts to set the type for some of them to <b>TYPE_CODE</b>, following the program control flow. When an instruction needs more than one byte, Hopper will set the type of the first byte to <b>TYPE_CODE</b>, and the following bytes to the <b>TYPE_NEXT</b> type. <br>
 Using the Python, you'll be able to manipulate the segments of disassembled files, retrieving information on bytes types, write or read data, change or create name of labels, etc... You'll usually starts at retrieving the current document, using the static method <b>Document.getCurrentDocument()</b>.<br>
-<br>
-I tried to named the functions in a way that makes it easy to find them. Feel free to contact me if something seems difficult to achieve, or if you have any suggestion. My e-mail address is <a href="mailto:bsr43@free.fr?subject=Hopper%20Script:%20help%20needed"><span class="s1">bsr43@free.fr</span></a>.</p>
-<p class="p1">Please note that you can use either, the integrated (very) light Python editor, or use a more convenient editor (like the insanely great TextMate editor). To use your own editor, simply click on the wheel, underneath the scripts list. This will open a Finder window where all scripts are. When you add, remove or edit files of this directory, Hopper automatically detects it.</p>
+
+I tried to named the functions in a way that makes it easy to find them. Feel free to contact me if something seems difficult to achieve, or if you have any suggestion. My e-mail address is <a href="mailto:bsr43@free.fr?subject=Hopper%20Script:%20help%20needed"><span class="s1">bsr43@free.fr</span></a>.
+Please note that you can use either, the integrated (very) light Python editor, or use a more convenient editor (like the insanely great TextMate editor). To use your own editor, simply click on the wheel, underneath the scripts list. This will open a Finder window where all scripts are. When you add, remove or edit files of this directory, Hopper automatically detects it.
 <table cellspacing="0" cellpadding="0" class="t1">
   <tbody>
     <tr>
@@ -249,6 +221,3 @@ I tried to named the functions in a way that makes it easy to find them. Feel fr
     </tr>
   </tbody>
 </table>
-
-
-</body></html>
