@@ -106,6 +106,7 @@ Please note that you can use either, the integrated (very) light Python editor, 
         <p class="p6">&nbsp;&nbsp;&nbsp;&nbsp;<b>TYPE_INT</b> : an integer of 4 bytes</p>
         <p class="p6">&nbsp;&nbsp;&nbsp;&nbsp;<b>TYPE_LONG</b> : an integer of 8 bytes</p>
         <p class="p6">&nbsp;&nbsp;&nbsp;&nbsp;<b>TYPE_ASCII</b> : an ASCII string</p>
+        <p class="p6">&nbsp;&nbsp;&nbsp;&nbsp;<b>TYPE_UNICODE</b> : a UTF-8 string</p>
         <p class="p6">&nbsp;&nbsp;&nbsp;&nbsp;<b>TYPE_CODE</b> : an instruction</p>
         <p class="p6">&nbsp;&nbsp;&nbsp;&nbsp;<b>TYPE_PROCEDURE</b> : a procedure</p>
         <p class="p10"><br></p>
