@@ -149,9 +149,9 @@ Please note that you can use either, the integrated (very) light Python editor, 
         <p class="p7"><b>setARMModeAtAddress(addr)</b></p>
         <p class="p9">Set the ARM mode at the given address.</p>
         <p class="p7"><b>getTypeAtAddress(addr)</b></p>
-        <p class="p9">Returns the type of the byte at a given address. The type can be <b>TYPE_UNDEFINED</b>, <b>TYPE_NEXT</b>, <b>TYPE_BYTE</b>, <b>TYPE_SHORT</b>, <b>TYPE_INT</b>, <b>TYPE_LONG</b>, <b>TYPE_ASCII</b>, <b>TYPE_CODE</b> or <b>TYPE_PROCEDURE</b>. The method will returns -1 if the address is outside the segment.</p>
+        <p class="p9">Returns the type of the byte at a given address. The type can be <b>TYPE_UNDEFINED</b>, <b>TYPE_NEXT</b>, <b>TYPE_BYTE</b>, <b>TYPE_SHORT</b>, <b>TYPE_INT</b>, <b>TYPE_LONG</b>, <b>TYPE_ASCII</b>, <b>TYPE_UNICODE</b>, <b>TYPE_CODE</b> or <b>TYPE_PROCEDURE</b>. The method will returns -1 if the address is outside the segment.</p>
         <p class="p7"><b>setTypeAtAddress(addr,length,typeValue)</b></p>
-        <p class="p9">Set the type of a byte range. The type must be <b>TYPE_UNDEFINED</b>, <b>TYPE_BYTE</b>, <b>TYPE_SHORT</b>, <b>TYPE_INT</b>, <b>TYPE_LONG</b> or <b>TYPE_ASCII</b>.</p>
+        <p class="p9">Set the type of a byte range. The type must be <b>TYPE_UNDEFINED</b>, <b>TYPE_BYTE</b>, <b>TYPE_SHORT</b>, <b>TYPE_INT</b>, <b>TYPE_LONG</b>, <b>TYPE_ASCII</b>, or <b>TYPE_UNICODE</b>.</p>
         <p class="p7"><b>getNextAddressWithType(addr,typeValue)</b></p>
         <p class="p9">Returns the next address of a given type. The search begins at the given address, so the returned value can be the given address itself. If no address are found, the returned value is <b>BAD_ADDRESS</b>.</p>
         <p class="p7"><b>disassembleWholeSegment()</b></p>
